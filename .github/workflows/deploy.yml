@@ -21,8 +21,6 @@ jobs:
         uses: actions/checkout@v6
       - name: Preparar GitHub Pages
         uses: actions/configure-pages@v6
-        with:
-          enablement: true
       - name: Empaquetar página
         uses: actions/upload-pages-artifact@v4
         with:
@@ -30,5 +28,7 @@ jobs:
       - name: Publicar en GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+
 
 
